@@ -1,0 +1,13 @@
+{
+  "name": "AzuraCast",
+  "source": "https://www.azuracast.com/",
+  "docker_image": "azuracast/azuracast:0.24.0",
+  "version": "0.24.0",
+  "repository": "https://github.com/waskevin/tnas-app-azuracast",
+  "architectures": [
+    "linux/amd64",
+    "linux/arm64"
+  ],
+  "description": "AzuraCast container application prepared for TerraMaster TOS",
+  "submission_status": "not_submitted"
+}
