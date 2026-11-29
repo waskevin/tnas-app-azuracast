@@ -22,10 +22,10 @@ AzuraCast 是一个可在自有 NAS 上运行的容器应用。
 ## Docker 运行示例
 
 ```bash
-docker run -d --name azuracast --restart unless-stopped -e TZ=Asia/Shanghai azuracast/azuracast:0.24.0
+docker compose up -d
 ```
 
-如应用提供 Web UI，请根据上游文档和镜像暴露端口配置 TOS 应用端口映射；不要直接复用系统保留端口。数据目录应映射到 NAS 应用数据目录，以便升级和备份。
+官方 AzuraCast 使用 HTTP/HTTPS 容器端口 80/443。本 TOS 包映射宿主机 10056/10443，并将电台站点、运行存储和备份目录持久化到 `./stations`、`./storage`、`./backups`。
 
 ## 配置与数据
 
