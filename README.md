@@ -45,7 +45,6 @@ docker compose up -d
 - 上游：https://www.azuracast.com/
 - 镜像：https://hub.docker.com/r/azuracast/azuracast
 
-
 ## 仓库文件
 
 - README.md：项目说明与双架构部署说明。
